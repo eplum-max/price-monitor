@@ -2403,5 +2403,10 @@
     "timestamp": "2026-12-28T15:30:44.457244",
     "price": 208.0,
     "alerted": false
+  },
+  {
+    "timestamp": "2026-12-29T01:27:46.645461",
+    "price": 208.0,
+    "alerted": false
   }
 ]
